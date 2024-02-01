@@ -1,0 +1,1 @@
+ShinerCoreRemote collects absolutely no data about you and stores nothing nowhere.
